@@ -36,7 +36,7 @@ export const projectdata = {
         },
         {
             type: "video_large",
-            value: "/assets/visual/escaperoom/entomfull.mp4"
+            value: "/assets/visual/escaperoom/entom.mp4"
         },
         {
             type: "project_summary_copy",
@@ -539,7 +539,7 @@ export const projectdata = {
         },
         {
             type: "video_large",
-            value: "/assets/visual/escaperoom/eroomfull.mp4"
+            value: "/assets/visual/escaperoom/escaperoomtrim.mp4"
         },
         {
             type: "inline_summary_title",
