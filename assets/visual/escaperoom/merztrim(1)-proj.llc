@@ -1,0 +1,12 @@
+{
+  version: 2,
+  mediaFileName: 'merztrim(1).mp4',
+  cutSegments: [
+    {
+      start: 0.9119743520449077,
+      end: 22.298667,
+      name: '',
+      selected: true,
+    },
+  ],
+}

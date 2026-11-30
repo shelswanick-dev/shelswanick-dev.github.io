@@ -1,0 +1,30 @@
+{
+  version: 2,
+  mediaFileName: 'Entomology-Escape-Room-iPad-Walkthrough.mp4',
+  cutSegments: [
+    {
+      start: 196.623502,
+      end: 210.533145,
+      name: '',
+      selected: false,
+    },
+    {
+      start: 313.741283,
+      end: 325.61031,
+      name: '',
+      selected: false,
+    },
+    {
+      start: 833.91135,
+      end: 837.215011,
+      name: '',
+      selected: false,
+    },
+    {
+      start: 860.644378,
+      end: 881.821292,
+      name: '',
+      selected: true,
+    },
+  ],
+}

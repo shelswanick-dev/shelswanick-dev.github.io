@@ -1,0 +1,30 @@
+{
+  version: 2,
+  mediaFileName: 'escaperoom.mp4',
+  cutSegments: [
+    {
+      start: 72.25470036567764,
+      end: 76.2030446479551,
+      name: '',
+      selected: true,
+    },
+    {
+      start: 76.59787907618283,
+      end: 80.54622335846031,
+      name: '',
+      selected: false,
+    },
+    {
+      start: 56.954866271852445,
+      end: 61.692879410585405,
+      name: '',
+      selected: true,
+    },
+    {
+      start: 88.44291192301525,
+      end: 96.53701770168404,
+      name: '',
+      selected: true,
+    },
+  ],
+}
