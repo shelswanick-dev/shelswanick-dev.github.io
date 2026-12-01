@@ -600,11 +600,15 @@ export const projectdata = {
             value: "A set of reusable components for VR experiences"
         },
         {
+            type: "img",
+            value: "/assets/visual/vrck/assets/visual/vrck/vrck.jpg"
+        },
+        {
             type: "project_summary_copy",
             value: "Way back before mobile VR was even a thing, and before OpenVR and Oculus's SDKs were more developed, and before Unity had its XR Interaction Toolkit, we built an internal VR framework that allowed us to quickly and easily build VR experiences with better polish around a number of common weaknesses we found in most VR work at the time. We used and extended this framework across many progress over the following seven or so years, tuning it to the work. The following is a broad overview of its features, leaving out plenty of miscellaneous details and features, and the many variations and extensions we made for the various projects we applied it to."
         }, 
         {
-            type: "page_heading",
+            type: "inline_summary_title",
             value: "Smooth Transitions"
         },
         {
@@ -612,7 +616,7 @@ export const projectdata = {
             value: "In nearly every VR game and app I've played (at least at the time we built this and for several years after), the game loading between scenes came with terribly jarring second of a stuttering, followed by a pitch-black pause and a spinning hourglass icon, before finally enterring the next scene with a second of freezing before things got moving again.\n\nWhile the relatively high memory usage of VR apps and the not amazing load times of mobile VR processors can contribute, The primary reason for this is a consequence of keeping head tracking/motion tracking active while the transition is occurring. Most games load scenes with some stuttering, but it isn't an issue because the user doesn't expect to have control for a moment after causing a scene change. In VR though, head tracking fails during that moment, and your view stops following your head. Even after fading to black, artifacts from Application Spacewarp (an Oculus feature that attempts to hide dropped frames by reprojecting the previous frame according to new head orientations) can become harshly visible. Another factor that extends the time that this issue spends visible is the long startup time of a new camera after destroying the old one for a scene change.\n\nTo deal with this, we built a system that manages a smoother unloading process, fading completely to black, unloading assets in pieces, and then preserving the player's camera during the loading of the next scene. The app waits to fade back in from black until everything is done loading and head tracking is working again, ensuring that there is never a visible stutter."
         }, 
         {
-            type: "page_heading",
+            type: "inline_summary_title",
             value: "Portable rigs and staging"
         },
         {
@@ -620,7 +624,7 @@ export const projectdata = {
             value: "In a VR project with many different scenes, one of the most common sources of headaches and bugs is managing the many different rigs and attached controllers and interacting tools, and UI elements.(By rig, i mean the player's VR components in the scene as a group, consisting of the tracking area, the camera, the tracked positions of the head and controllers, and a number of other related elements and pieces that can vary between platforms. This excludes interactable objects in the world that aren't attached to the player.) Often, different scenes would have different specific interactions expected, and thus require different functional elements attached to the rig. Often, artistic details about the player's hands or the UI attached to their rig, or the tools they might weild, are changed and might get updated in one scene and stay outdated in another. Often, bugs and edge cases would arise from the players picking up objects or UI elements becoming active while attached to the rig before a scene change, and objects would either be brought along or left behind unexpectedly.\n\nWe addressed these and many more issues by building a system that cleanly and reliably compartmentalizes all the pieces of a rig that should be the same across scenes and those that should be free to change. Scenes would have a proxy rig that mirrored the structure of the main rig, and interactive components and tools would be attached to the proxy during scene editing. All components would be aware of whether they are intended to stay in the original scene or be brought along with scene changes, and at runtime, the system would adjust things or create connections accordingly, to make sure everything behaves predictably and as intended.\n\nAs a result of this organizing and modularizing of the rig, we were also able to add many convenient tools for tweaking the visual and functional details of sccene changes, as well as some very helpful management of various rig and rig component presets and prefabs. I cannot overstate how much time this aspect of the vr framework has saved me over the years!"
         },
         {
-            type: "page_heading",
+            type: "inline_summary_title",
             value: "Interactable objects and better grabbing"
         },
         {
@@ -629,22 +633,18 @@ export const projectdata = {
         }, 
         {
             type: "img",
-            value: "/assets/visual/vrck/handticipation.png"
+            value: "/assets/visual/vrck/handticipations.png"
         },
         {
-            type: "page_heading",
+            type: "inline_summary_title",
             value: "Handticipations"
         },
         {
             type: "project_summary_copy",
             value: "One of the biggest pain points for VR apps and their users then was intuiting which objects might be interactable, when they were interactable, and when itneractable objects were being \'hovered\', so to speak. We developed a system that provided a range of reusable options for clear visual prompts to attach to interactable objects, haptic rumbles for the different states, as well as a system of hand animations that could respond to these states, giving additional clarity to the user about the current states of interaction and potential interaction. There were many variations of these 'Handticipations'. (visual indications of a user's hand 'anticipating' interaction) Some were simple and less intrusive, like glowing outlines or shimmering surfaces on target objects - but several of the more complex ones made available interactions more obvious, like dotted or arrowed lines marching from the palm toward the target object, or ghostly hands demonstrating the intended action. Much of our target audience wasn't comprised of gamers or people familiar with VR, so these cues saw a lot of use and helped a ton." 
-        }, 
-        {
-            type: "img",
-            value: "assets/visual/vrck/handticipations.png"
         },
         {
-            type: "page_heading",
+            type: "inline_summary_title",
             value: "Hand Animations"
         },
         {
@@ -656,7 +656,7 @@ export const projectdata = {
             value: "assets/visual/vrck/grips.png"
         },
         {
-            type: "page_heading",
+            type: "inline_summary_title",
             value: "Grips"
         },
         {
@@ -664,7 +664,7 @@ export const projectdata = {
             value: "A number of VR interactions that came up in our work that required one or multiple hands to attach to dynamic or stationary objects in the envirnment, like wheels, valves, leves, clipboards, and more. We Implemented a flexible grip system that allowed us to build things like this modularly with clean animation and reliable input handling, greatly simplifying the process of creating complex interactions."
         }, 
         {
-            type: "page_heading",
+            type: "inline_summary_title",
             value: "VR UI"
         },
         {
@@ -672,7 +672,7 @@ export const projectdata = {
             value: "At the time that we built this framework, the other VR UI solutions were buggy or incomplete, or imposed unwanted constraints on the sorts of UI you could build. We built a system for adding VR interactivity easily to any UI element, or even to any object at all. We circumvented unity's graphic raycaster system to avoid unreliable compatibility with VR and unity UI at the time, and to allow us potentially use any 3d objects or sprites as user interface pieces in addition to unity's proper 'UI' components. The accompanying UI pointer module on the player's hands allowed for many different kinds of interaction and visual feedback, custom pointer lines, configurable handedness, smoothing, custom filters, and more. Later, we even extended the UI system to permit interaction via poking and touching with the VR hand, and seamless handoff between the two according to hand proximity to interactive elements."
         },
         {
-            type: "page_heading",
+            type: "inline_summary_title",
             value: "Tablet Cross-Compatibility"
         },
         {
@@ -680,7 +680,7 @@ export const projectdata = {
             value: "not long after building this, we found ourselves adapting many of our projects for tablet devices, in order to make the experiences more widely available to users who did not have access to VR headsets. Rather than build parallel versions of these works that scrapped all of the VR components and wiring to rebuild everything for mobile, we extended the framework to automatically convert any VR interactions into mobile-compatible ones, with touch-based input and gesture recognition that mimicked the VR interactions as closely as possible. Features that were specific enough to require unique reworks between devices handled both variants as unobtrusively as possible, and in most cases, converting to mobile was as simple as changing a toggle to 'tablet mode'."
         },
         {
-            type: "page_heading",
+            type: "inline_summary_title",
             value: "An in-house framework that matched our needs and evolved to keep up with changing tech"
         },
         {
