@@ -287,7 +287,7 @@ export const projectdata = {
             value: "In these wild days of 2026, the future was yesterday and talking machines are normal. This was NOT the case when we made this project, and I believe we accomplished a lot with handwritten dialogue. While modern LLMs can provide astonishingly natural-feeling conversation, the technologies limitations has significant implications for this app's use case and similar use cases. <a href=\"projects/project.html?projectid=salessim\">Check out Procedure Assistant to see how we take advantage of LLM's strengths while managing its flaws</a>"
         },
     ],
-    merz: [
+    injectables: [
         {
             type: "head_title_description",
             value: "Injectable Procedures"
@@ -302,7 +302,7 @@ export const projectdata = {
         },
         {
             type: "video_large",
-            value: "./assets/visual/merz/merz.mp4"
+            value: "./assets/visual/injectables/injectables.mp4"
         },
         {
             type: "inline_summary_title",
@@ -322,7 +322,7 @@ export const projectdata = {
         },
         {
             type: "video_large",
-            value: "./assets/visual/merz/merzsmalltrim.mp4"
+            value: "./assets/visual/injectables/injectablessmalltrim.mp4"
         },
         {
             type: "inline_summary_title",
@@ -334,7 +334,7 @@ export const projectdata = {
         },
         {
             type: "img",
-            value: "./assets/visual/merz/inset.gif",
+            value: "./assets/visual/injectables/inset.gif",
             alt: "a cropped view of the 'inset window' showing a cross section of skin"
         },
     ],
