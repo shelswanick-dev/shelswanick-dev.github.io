@@ -36,7 +36,7 @@ export const projectdata = {
         },
         {
             type: "video_large",
-            value: "/assets/visual/escaperoom/entom.mp4"
+            value: "../visual/escaperoom/entom.mp4"
         },
         {
             type: "project_summary_copy",
@@ -60,7 +60,7 @@ export const projectdata = {
         },
         {
             type: "img",
-            value: "/assets/visual/escaperoom/vrx.png"
+            value: "../visual/escaperoom/vrx.png"
         },
         {
             type: "inline_summary_title",
@@ -86,7 +86,7 @@ export const projectdata = {
         },
         {
             type: "video_large",
-            value: "/assets/visual/afib/afibfull_nobrand.mov"
+            value: "../visual/afib/afibfull_nobrand.mov"
         },
         {
             type: "inline_summary_title",
@@ -98,7 +98,7 @@ export const projectdata = {
         },
         {
             type: "img",
-            value: "/assets/visual/afib/controls1.gif"
+            value: "../visual/afib/controls1.gif"
         },
         {
             type: "inline_summary_title",
@@ -110,7 +110,7 @@ export const projectdata = {
         },
         {
             type: "img",
-            value: "/assets/visual/afib/balloon.gif"
+            value: "../visual/afib/balloon.gif"
         },
         {
             type: "inline_summary_title",
@@ -144,7 +144,7 @@ export const projectdata = {
         },
         {
             type: "video_large",
-            value: "/assets/visual/uveitis/uvoverview.mp4"
+            value: "../visual/uveitis/uvoverview.mp4"
         },
         {
             type: "inline_summary_title",
@@ -156,7 +156,7 @@ export const projectdata = {
         },
         {
             type: "video_large",
-            value: "/assets/visual/uveitis/snellen.mp4"
+            value: "../visual/uveitis/snellen.mp4"
         },
         {
             type: "inline_summary_title",
@@ -168,7 +168,7 @@ export const projectdata = {
         },
         {
             type: "video_large",
-            value: "/assets/visual/uveitis/birdwatch.mp4"
+            value: "../visual/uveitis/birdwatch.mp4"
         },
         {
             type: "inline_summary_title",
@@ -180,7 +180,7 @@ export const projectdata = {
         },
         {
             type: "video_large",
-            value: "/assets/visual/uveitis/atv.mp4"
+            value: "../visual/uveitis/atv.mp4"
         },
         {
             type: "inline_summary_title",
@@ -202,11 +202,11 @@ export const projectdata = {
         },
         {
             type: "project_summary_copy",
-            value: "This was a set of shaders and related scripting that I built to produce animated watercolor-splash animatics. It got used several times in different projects and iterations. This example comes from the <a href=\"/assets/projects/migraines.html\">migraines project.</a>\n\nThis project involved creating animated watercolor sequences to accompany narration about patients’ struggles with their respective diseases."
+            value: "This was a set of shaders and related scripting that I built to produce animated watercolor-splash animatics. It got used several times in different projects and iterations. This example comes from the <a href=\"../projects/migraines.html\">migraines project.</a>\n\nThis project involved creating animated watercolor sequences to accompany narration about patients’ struggles with their respective diseases."
         },
         {
             type: "video_large",
-            value: "/assets/visual/migraines/wcanimatic.mp4"
+            value: "../visual/migraines/wcanimatic.mp4"
         },
         {
             type: "inline_summary_title",
@@ -218,7 +218,7 @@ export const projectdata = {
         },
         {
             type: "video_large",
-            value: "/assets/visual/migraines/watercolor2.mp4"
+            value: "../visual/migraines/watercolor2.mp4"
         },
         {
             type: "inline_summary_title",
@@ -244,7 +244,7 @@ export const projectdata = {
         },
         {
             type: "video_large",
-            value: "/assets/visual/salessim/salessim.mp4"
+            value: "../visual/salessim/salessim.mp4"
         },
         {
             type: "inline_summary_title",
@@ -302,7 +302,7 @@ export const projectdata = {
         },
         {
             type: "video_large",
-            value: "/assets/visual/merz/merz.mp4"
+            value: "../visual/merz/merz.mp4"
         },
         {
             type: "inline_summary_title",
@@ -322,7 +322,7 @@ export const projectdata = {
         },
         {
             type: "video_large",
-            value: "/assets/visual/merz/merzsmalltrim.mp4"
+            value: "../visual/merz/merzsmalltrim.mp4"
         },
         {
             type: "inline_summary_title",
@@ -334,7 +334,7 @@ export const projectdata = {
         },
         {
             type: "img",
-            value: "/assets/visual/merz/inset.gif",
+            value: "../visual/merz/inset.gif",
             alt: "a cropped view of the 'inset window' showing a cross section of skin"
         },
     ],
@@ -349,7 +349,7 @@ export const projectdata = {
         },
         {
             type: "video_large",
-            value: "/assets/visual/gastro/WEBAR.mp4"
+            value: "../visual/gastro/WEBAR.mp4"
         },
         {
             type: "inline_summary_title",
@@ -381,7 +381,7 @@ export const projectdata = {
         },
         {
             type: "project_summary_copy",
-            value: "There was a lot of content for this project, split into several distinct chapters with a number of challenging visuals including unfolding storybook pages,portal windows into intestinal tunnels, animated characters, and a three.js adaptation of <a href=\"/assets/projects/watercoloranimatic.html\">the watercolor animatic effect.</a> Many of these involved using less-standard model features that blender's incpomplete-at-the-time GLTF exporter did not fully support. I wrote a number of post-processing scripts and custom shaders to fix and optimize these models for use in the webAR environment, for specific use cases."
+            value: "There was a lot of content for this project, split into several distinct chapters with a number of challenging visuals including unfolding storybook pages,portal windows into intestinal tunnels, animated characters, and a three.js adaptation of <a href=\"../projects/watercoloranimatic.html\">the watercolor animatic effect.</a> Many of these involved using less-standard model features that blender's incpomplete-at-the-time GLTF exporter did not fully support. I wrote a number of post-processing scripts and custom shaders to fix and optimize these models for use in the webAR environment, for specific use cases."
         },
         {
             type: "inline_summary_title",
@@ -407,7 +407,7 @@ export const projectdata = {
         },
         {
             type: "video_large",
-            value: "/assets/visual/arthritis/RAPSAmod.mp4"
+            value: "../visual/arthritis/RAPSAmod.mp4"
         },
         {
             type: "project_summary_copy",
@@ -477,7 +477,7 @@ export const projectdata = {
         },
         {
             type: "video_large",
-            value: "/assets/visual/migraines/leftturn.mp4"
+            value: "../visual/migraines/leftturn.mp4"
         },
         {
             type: "inline_summary_title",
@@ -497,7 +497,7 @@ export const projectdata = {
         },
         {
             type: "video_large",
-            value: "/assets/visual/migraines/rockwallclimb.mp4"
+            value: "../visual/migraines/rockwallclimb.mp4"
         },
         {
             type: "inline_summary_title",
@@ -531,7 +531,7 @@ export const projectdata = {
         },
         {
             type: "video_large",
-            value: "/assets/visual/escaperoom/escaperoomtrim.mp4"
+            value: "../visual/escaperoom/escaperoomtrim.mp4"
         },
         {
             type: "inline_summary_title",
@@ -543,7 +543,7 @@ export const projectdata = {
         },
         // {
         //     type: "video_large",
-        //     value: "/assets/visual/escaperoom/escaperoomscenes.mp4"
+        //     value: "../visual/escaperoom/escaperoomscenes.mp4"
         // },
         {
             type: "inline_summary_title",
@@ -563,7 +563,7 @@ export const projectdata = {
         },
         {
             type: "video_large",
-            value: "/assets/visual/escaperoom/tunnel.mp4"
+            value: "../visual/escaperoom/tunnel.mp4"
         },
         {
             type: "inline_summary_title",
@@ -593,7 +593,7 @@ export const projectdata = {
         },
         {
             type: "img",
-            value: "/assets/visual/vrck/vrck.jpg"
+            value: "../visual/vrck/vrck.jpg"
         },
         {
             type: "project_summary_copy",
@@ -625,7 +625,7 @@ export const projectdata = {
         }, 
         {
             type: "img",
-            value: "/assets/visual/vrck/handticipations.png"
+            value: "../visual/vrck/handticipations.png"
         },
         {
             type: "inline_summary_title",

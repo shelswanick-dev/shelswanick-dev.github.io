@@ -1,6 +1,6 @@
-import {projectdata} from '/assets/js/projectdata.js';
+import {projectdata} from 'projectdata.js';
 var templates = document.createElement( 'template' );
-templates.innerHTML = await ( await fetch( '/assets/templates.html' )).text();
+templates.innerHTML = await ( await fetch( '../templates.html' )).text();
 
 const t_head_title_description = templates.content.querySelector("#t_head_title_description");
 const t_page_heading = templates.content.querySelector("#t_page_heading");

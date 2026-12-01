@@ -66,7 +66,7 @@ body {
   content:"";
   position: fixed;
   inset: 0;
-  background-image: url("/assets/visual/buttonsteppy.jpg");
+  background-image: url("visual/buttonsteppy.jpg");
   background-size: auto 100vh;
   background-position: center;
   background-repeat: no-repeat;
@@ -248,18 +248,18 @@ container-type: inline-size;}
 /* .project-tags { color: var(--muted); opacity: 0; transform: translateY(6px); transition: opacity 150ms, transform 150ms; }
 .project-card:hover .project-tags,
 .project-card:focus-visible .project-tags { opacity: 1; transform: translateY(0); } */
-#card_afib {  background-image: url("/assets/visual/cards/card_afib.png");}
-#card_uveitis {  background-image: url("/assets/visual/cards/card_snellen.png");}
-#card_arthritis {  background-image: url("/assets/visual/cards/card_arthritis.png");}
-#card_escaperoom {  background-image: url("/assets/visual/cards/card_escaperoom.png");}
-#card_entomology {  background-image: url("/assets/visual/cards/card_entom.png");}
-#card_gastro {  background-image: url("/assets/visual/cards/card_gastro.png");}
-#card_inject {  background-image: url("/assets/visual/cards/card_inject.png");}
-#card_migraines {  background-image: url("/assets/visual/cards/card_migraines.png");}
-#card_salessim {  background-image: url("/assets/visual/cards/card_salessim.png");}
-#card_snellen {  background-image: url("/assets/visual/cards/card_snellen.png");}
-#card_wc {  background-image: url("/assets/visual/cards/card_wc.png");}
-#card_vrck {  background-image: url("/assets/visual/vrck/vrck.jpg");}
+#card_afib {  background-image: url("visual/cards/card_afib.png");}
+#card_uveitis {  background-image: url("visual/cards/card_snellen.png");}
+#card_arthritis {  background-image: url("visual/cards/card_arthritis.png");}
+#card_escaperoom {  background-image: url("visual/cards/card_escaperoom.png");}
+#card_entomology {  background-image: url("visual/cards/card_entom.png");}
+#card_gastro {  background-image: url("visual/cards/card_gastro.png");}
+#card_inject {  background-image: url("visual/cards/card_inject.png");}
+#card_migraines {  background-image: url("visual/cards/card_migraines.png");}
+#card_salessim {  background-image: url("visual/cards/card_salessim.png");}
+#card_snellen {  background-image: url("visual/cards/card_snellen.png");}
+#card_wc {  background-image: url("visual/cards/card_wc.png");}
+#card_vrck {  background-image: url("visual/vrck/vrck.jpg");}
 
 
 #section-contact {
