@@ -15,11 +15,26 @@
   --copy-padding: 40px;
   --font-size-title-large: 60px;
   --font-size-title-med: 40px;
-  --font-size-title-small: 20px;
+  --font-size-title-small: 30px;
   --font-size-copy: 20px;
 }
+@media (max-width: 620px) {
+:root {
+  --page-width: 1120px;
+  --small-margin: 15px;
+  --med-margin: 25px;
+  --large-margin: 40px;
+  --copy-padding: 20px;
+  --font-size-title-large: 40px;
+  --font-size-title-med: 30px;
+  --font-size-title-small: 20px;
+  --font-size-copy: 16px;
+}
+}
 p { 
-  text-wrap: pretty; 
+  text-wrap: pretty;
+  white-space: pre-line;
+  text-align: justify;
 /* width:85%; */
 }
 a { color: inherit; }
@@ -44,7 +59,7 @@ body {
   width: min(60ch, 100% - 2rem);
   margin-inline: auto;
   margin-top: 0px;
-  padding-top:120px;
+  padding-top: 88px;
   /* padding-block: 2rem; */
 }
 #body-image {
@@ -146,13 +161,43 @@ nav a[aria-current="page"] { text-decoration: underline; text-underline-offset: 
 }
 #section-about h2 { margin: 0; font-size: 18px; }
 
+#section-projects-notice {
+  display: grid;
+  padding: 20px;
+  isolation: isolate;
+  position: relative;
+  background-color: var(--background);
+  border: var(--border);
+  border-radius: var(--border-radius);
+  font-size: 15px;
+  text-align: justify;
+  margin-left: 20px;
+  margin-right: 20px;
+  margin-bottom: 20px;
+}
+#section-projects-notice b {
+  font-weight: 900;
+}
+#section-projects-notice p {
+  text-align: justify;
+}
 #section-project-grid {
   background-color: var(--background);
   border: var(--border);
   border-radius: var(--border-radius);
 }
 .project-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0px; 
-padding: var(--copy-padding) var(--copy-padding)}
+padding: var(--copy-padding) var(--copy-padding);
+container-type: inline-size;}
+.project-grid-prompt {
+    grid-column: 1 / -1;
+    text-align: left;
+    word-wrap: break-word;
+    color: white;
+    background-color: #221e23;
+    padding: var(--copy-padding);
+    font-size: 15px;
+}
 .project-card {
   position: relative;
   aspect-ratio: 4 / 3;
@@ -166,6 +211,18 @@ padding: var(--copy-padding) var(--copy-padding)}
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
+}
+.project-card-multi {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  /* aspect-ratio: 4 / 3; */
+  /* padding: var(--copy-padding); */
+  overflow: hidden;
+}
+.project-card-multi .project-card {
+  flex: 1;
+  aspect-ratio: unset !important;
 }
 /* .project-card:hover,
 .project-card:focus-visible {} */
@@ -202,15 +259,20 @@ padding: var(--copy-padding) var(--copy-padding)}
 #card_salessim {  background-image: url("/assets/visual/cards/card_salessim.png");}
 #card_snellen {  background-image: url("/assets/visual/cards/card_snellen.png");}
 #card_wc {  background-image: url("/assets/visual/cards/card_wc.png");}
+#card_vrck {  background-image: url("/assets/visual/vrck/vrck.jpg");}
 
 
 #section-contact {
-  padding: var(--copy-padding) var(--copy-padding); 
+  padding: 20px 40px; 
   isolation: isolate;
   position: relative;
   background-color:var(--background);
   border: var(--border);
   border-radius: var(--border-radius);
+}
+#section-contact p {
+  margin-top:0;
+  margin-bottom: 20px;
 }
 .contact-links { display: flex; flex-direction: column; align-items: center; gap: 12px; }
 .contact-links a {
@@ -262,14 +324,21 @@ video {
 }
 
 @media (max-width: 680px) {
-  .header { align-items: flex-start; flex-direction: column; padding: 18px 0; }
-  nav { gap: 14px; }
-  .page { padding-top: 48px; }
-  .page-heading { margin-bottom: 56px; }
+  /* .header { align-items: flex-start; flex-direction: column; padding: 18px 0; } */
+  nav { gap: 10px; font-size:20px;}
+  nav a { flex:0 0 calc(( 100% / 2 ) - ( 10px * 1 / 2 ));}
+  body { padding-top: 110px; }
+  .page-heading h1 { font-size: 30px; }
+  .page-heading { margin-bottom: 26px; }
   #section-about,
   .list-item,
   .project-grid { grid-template-columns: 1fr; }
   #section-about { gap: 24px; }
   .media-placeholder { min-height: 280px; }
   .project-tags { opacity: 1; transform: none; }
+  .media-video-large { width: 100%; }
+  .project-summary-content img { width: 100%; }
+  h1 {text-align: left;}
+  .inline-summary-title div{ text-align: left; }
+  .project-card-multi { min-height: calc((100cqw - 40px) * 3/4 + 40px);}
 }

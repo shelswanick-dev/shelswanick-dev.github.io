@@ -86,7 +86,7 @@ export const projectdata = {
         },
         {
             type: "video_large",
-            value: "/assets/visual/afib/afibfull.mp4"
+            value: "/assets/visual/afib/afibfull_nobrand.mov"
         },
         {
             type: "inline_summary_title",
@@ -368,10 +368,6 @@ export const projectdata = {
             value: "normally, 3d graphics and interactivity in three.js are done entirely using javascript in code. There exists a package called A-frame which allows 3d scenes in three.js to be built in a much more convenient xml format. 8thwall built a fork of aframe with 8thwall built into the underlying three.js and 8thwall components added to the aframe library. This package is called 8frame. There is a 3d editor that allows aframe scenes to be edited in a format that much better resembles a typical standalone editor like unity. However, this editor is not normally compatible with 8frame."
         },
         {
-            type: "img",
-            value: "/assets/visual/escaperoom/vrx.png"
-        },
-        {
             type: "inline_summary_title",
             value: "Making a custom 8frame Editor"
         },
@@ -406,7 +402,7 @@ export const projectdata = {
             value: "Patient Journey - Arthritis"
         },
         {
-            type: "page_heading",
+            type: "project_summary_copy",
             value: "This experience focused on a type of arthritis that stiffens and deforms the fingers joints, causing a great deal of pain and difficulty with basic tasks."
         },
         {
@@ -414,16 +410,12 @@ export const projectdata = {
             value: "/assets/visual/arthritis/RAPSAmod.mp4"
         },
         {
-            type: "inline_summary_title",
-            value: "8thwall"
-        },
-        {
             type: "project_summary_copy",
-            value: "At the time, the primary means of creating with AR was using ARKit or AR core to make mobile apps, or ARFoundation through Unity to build it once and port to both. There were a few options for building web-based AR experiences that ran in the browser and didn’t need to be downloaded to run. 8thwall’s tracking was much better than its competitors at the time, so when we realized we needed to build a web AR experience, we went about converting some of our previous AR work into 8thwall."
+            value: "Though it explored the causes and mechanisms of the diseases in great detail later on, the project first explored the challenges faced by patients with arthritis in performing everyday tasks and aimed to create an immersive VR experience to simulate these difficulties. "
         },
         {
             type: "inline_summary_title",
-            value: "Kayak game"
+            value: "Kayaking"
         },
         {
             type: "project_summary_copy",
@@ -601,7 +593,7 @@ export const projectdata = {
         },
         {
             type: "img",
-            value: "/assets/visual/vrck/assets/visual/vrck/vrck.jpg"
+            value: "/assets/visual/vrck/vrck.jpg"
         },
         {
             type: "project_summary_copy",
@@ -651,10 +643,10 @@ export const projectdata = {
             type: "project_summary_copy",
             value: "in addition to the dynamic posing mentioned above to indicate pending grabs, touches, and ui pointing, we also implemented that full range of 'touch presence' animations that oculus does natively for its Touch controllers. This means thumbs and fingers raising and curling to match if the user's fingers were resting on the actual button surface, as well as fingers curling when pressing triggers, thumbs tapping face buttons, and thumbs tilting along with thumbsticks to match the user's real hand. We also added a collection of common grab poses (e.g. ball, pole, phone, fist, paper, point) and a simple wizard for quickly producing new grab poses without needing to go through the animation process or create an temporary objects that one would need to remember to clean up after. Interactable objects had quick access to the full library of hand poses, and defaults could be applied on per-project, per-scene, and even per-hand levels."
         },
-        {
-            type: "img",
-            value: "assets/visual/vrck/grips.png"
-        },
+        // {
+        //     type: "img",
+        //     value: "assets/visual/vrck/grips.png"
+        // },
         {
             type: "inline_summary_title",
             value: "Grips"

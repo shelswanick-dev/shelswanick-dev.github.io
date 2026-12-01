@@ -1,4 +1,4 @@
-import {projectdata} from '/js/projectdata.js';
+import {projectdata} from '/assets/js/projectdata.js';
 var templates = document.createElement( 'template' );
 templates.innerHTML = await ( await fetch( '/assets/templates.html' )).text();
 
@@ -24,7 +24,7 @@ for (let key in content) {
       case "head_title_description":
         newnode = t_head_title_description.content.cloneNode(true);
         newnode.querySelector("meta").setAttribute("content", item.value);
-        newnode.querySelector("title").textContent = item.value;
+        newnode.querySelector("title").innerHTML = item.value;
         document.querySelector("head").appendChild(newnode);
         break;
       case "page_heading":
@@ -54,7 +54,7 @@ for (let key in content) {
       case "inline_summary_title":
         // Inject inline summary title
         newnode = t_inline_summary_title.content.cloneNode(true);
-        newnode.querySelector("[data-text]").textContent = item.value;
+        newnode.querySelector("[data-text]").innerHTML = item.value;
         
         // if (lasttype === "project_summary_copy") {
         //   newnode.querySelector(".inline-summary-title").className += " large-top-margin";
@@ -68,7 +68,7 @@ for (let key in content) {
       case "project_summary_copy":
         // Inject project summary copy
         newnode = t_project_summary_copy.content.cloneNode(true);
-        newnode.querySelector("[data-text]").textContent = item.value;
+        newnode.querySelector("[data-text]").innerHTML = item.value;
         contentContainer.appendChild(newnode);
         break;
       default:
