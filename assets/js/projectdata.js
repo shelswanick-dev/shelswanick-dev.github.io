@@ -302,7 +302,7 @@ export const projectdata = {
         },
         {
             type: "video_large",
-            value: "./assets/visual/injectables/injectables.mp4"
+            value: "./assets/visual/injectables/injectablesshorttrim.mp4"
         },
         {
             type: "inline_summary_title",
@@ -320,10 +320,10 @@ export const projectdata = {
             type: "project_summary_copy",
             value: "One of the challenges we faced was the many layers of competing transparency in the facial anatomy exploration. The veins, vessels, muscles, and skin all needed to b capable of fading in and out while being woven through each other and intersecting. This meant that typical depth-sorting wasn’t viable. To solve this, I built a custom render pipeline with separate stages for each component of the anatomy, and multiple compositing modes to be switched between depending on the current anatomy view."
         },
-        {
-            type: "video_large",
-            value: "./assets/visual/injectables/injectablessmalltrim.mp4"
-        },
+        // {
+        //     type: "video_large",
+        //     value: "./assets/visual/injectables/injectablessmalltrim.mp4"
+        // },
         {
             type: "inline_summary_title",
             value: "Two Camera Perspectives With One Camera"
@@ -332,11 +332,11 @@ export const projectdata = {
             type: "project_summary_copy",
             value: "Another interesting challenge from this project was the inset view shown during the injections. The head model and the anatomy it contains was already very expensive to render, and the inset needed to contain additional highly detailed cross sections of skin layers and injection fluids. The traditional method for inset windows uses a two-camera setup, which entails significant overhead on mobile gpus, putting us well over our render budget and causing noticeable frame drops. We solved this by rendering both the head and the inset contents in the same camera, in the same space, and using the inset window area as a lense that hid one and revealed the other."
         },
-        {
-            type: "img",
-            value: "./assets/visual/injectables/inset.gif",
-            alt: "a cropped view of the 'inset window' showing a cross section of skin"
-        },
+        // {
+        //     type: "img",
+        //     value: "./assets/visual/injectables/inset.gif",
+        //     alt: "a cropped view of the 'inset window' showing a cross section of skin"
+        // },
     ],
     gastro: [
         {
