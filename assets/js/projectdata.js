@@ -284,7 +284,7 @@ export const projectdata = {
         },
         {
             type: "project_summary_copy",
-            value: "In these wild days of 2026, the future was yesterday and talking machines are normal. This was NOT the case when we made this project, and I believe we accomplished a lot with handwritten dialogue. While modern LLMs can provide astonishingly natural-feeling conversation, the technologies limitations has significant implications for this app's use case and similar use cases. <a href=\"projects/project.html?projectid=salessim\">Check out Procedure Assistant to see how we take advantage of LLM's strengths while managing its flaws</a>"
+            value: "In these wild days of 2026, the future was yesterday and talking machines are normal. This was NOT the case when we made this project, and I believe we accomplished a lot with fully handwritten dialogue and manual interpretation of users' voice input. While modern LLMs can provide astonishingly natural-feeling conversation, the technology's limitations have significant implications for this app's use case and similar use cases. <a href=\"projects/project.html?projectid=salessim\">Check out Procedure Assistant to see what a more modern approach looks like.</a>"
         },
     ],
     injectables: [
