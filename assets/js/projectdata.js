@@ -36,7 +36,7 @@ export const projectdata = {
         },
         {
             type: "video_large",
-            value: "../visual/escaperoom/entom.mp4"
+            value: "./assets/visual/escaperoom/entom.mp4"
         },
         {
             type: "project_summary_copy",
@@ -60,7 +60,7 @@ export const projectdata = {
         },
         {
             type: "img",
-            value: "../visual/escaperoom/vrx.png"
+            value: "./assets/visual/escaperoom/vrx.png"
         },
         {
             type: "inline_summary_title",
@@ -86,7 +86,7 @@ export const projectdata = {
         },
         {
             type: "video_large",
-            value: "../visual/afib/afibfull_nobrand.mov"
+            value: "./assets/visual/afib/afibfull_nobrand.mov"
         },
         {
             type: "inline_summary_title",
@@ -98,7 +98,7 @@ export const projectdata = {
         },
         {
             type: "img",
-            value: "../visual/afib/controls1.gif"
+            value: "./assets/visual/afib/controls1.gif"
         },
         {
             type: "inline_summary_title",
@@ -110,7 +110,7 @@ export const projectdata = {
         },
         {
             type: "img",
-            value: "../visual/afib/balloon.gif"
+            value: "./assets/visual/afib/balloon.gif"
         },
         {
             type: "inline_summary_title",
@@ -144,7 +144,7 @@ export const projectdata = {
         },
         {
             type: "video_large",
-            value: "../visual/uveitis/uvoverview.mp4"
+            value: "./assets/visual/uveitis/uvoverview.mp4"
         },
         {
             type: "inline_summary_title",
@@ -156,7 +156,7 @@ export const projectdata = {
         },
         {
             type: "video_large",
-            value: "../visual/uveitis/snellen.mp4"
+            value: "./assets/visual/uveitis/snellen.mp4"
         },
         {
             type: "inline_summary_title",
@@ -168,7 +168,7 @@ export const projectdata = {
         },
         {
             type: "video_large",
-            value: "../visual/uveitis/birdwatch.mp4"
+            value: "./assets/visual/uveitis/birdwatch.mp4"
         },
         {
             type: "inline_summary_title",
@@ -180,7 +180,7 @@ export const projectdata = {
         },
         {
             type: "video_large",
-            value: "../visual/uveitis/atv.mp4"
+            value: "./assets/visual/uveitis/atv.mp4"
         },
         {
             type: "inline_summary_title",
@@ -206,7 +206,7 @@ export const projectdata = {
         },
         {
             type: "video_large",
-            value: "../visual/migraines/wcanimatic.mp4"
+            value: "./assets/visual/migraines/wcanimatic.mp4"
         },
         {
             type: "inline_summary_title",
@@ -218,7 +218,7 @@ export const projectdata = {
         },
         {
             type: "video_large",
-            value: "../visual/migraines/watercolor2.mp4"
+            value: "./assets/visual/migraines/watercolor2.mp4"
         },
         {
             type: "inline_summary_title",
@@ -244,7 +244,7 @@ export const projectdata = {
         },
         {
             type: "video_large",
-            value: "../visual/salessim/salessim.mp4"
+            value: "./assets/visual/salessim/salessim.mp4"
         },
         {
             type: "inline_summary_title",
@@ -302,7 +302,7 @@ export const projectdata = {
         },
         {
             type: "video_large",
-            value: "../visual/merz/merz.mp4"
+            value: "./assets/visual/merz/merz.mp4"
         },
         {
             type: "inline_summary_title",
@@ -322,7 +322,7 @@ export const projectdata = {
         },
         {
             type: "video_large",
-            value: "../visual/merz/merzsmalltrim.mp4"
+            value: "./assets/visual/merz/merzsmalltrim.mp4"
         },
         {
             type: "inline_summary_title",
@@ -334,7 +334,7 @@ export const projectdata = {
         },
         {
             type: "img",
-            value: "../visual/merz/inset.gif",
+            value: "./assets/visual/merz/inset.gif",
             alt: "a cropped view of the 'inset window' showing a cross section of skin"
         },
     ],
@@ -349,7 +349,7 @@ export const projectdata = {
         },
         {
             type: "video_large",
-            value: "../visual/gastro/WEBAR.mp4"
+            value: "./assets/visual/gastro/WEBAR.mp4"
         },
         {
             type: "inline_summary_title",
@@ -407,7 +407,7 @@ export const projectdata = {
         },
         {
             type: "video_large",
-            value: "../visual/arthritis/RAPSAmod.mp4"
+            value: "./assets/visual/arthritis/RAPSAmod.mp4"
         },
         {
             type: "project_summary_copy",
@@ -477,7 +477,7 @@ export const projectdata = {
         },
         {
             type: "video_large",
-            value: "../visual/migraines/leftturn.mp4"
+            value: "./assets/visual/migraines/leftturn.mp4"
         },
         {
             type: "inline_summary_title",
@@ -497,7 +497,7 @@ export const projectdata = {
         },
         {
             type: "video_large",
-            value: "../visual/migraines/rockwallclimb.mp4"
+            value: "./assets/visual/migraines/rockwallclimb.mp4"
         },
         {
             type: "inline_summary_title",
@@ -531,7 +531,7 @@ export const projectdata = {
         },
         {
             type: "video_large",
-            value: "../visual/escaperoom/escaperoomtrim.mp4"
+            value: "./assets/visual/escaperoom/escaperoomtrim.mp4"
         },
         {
             type: "inline_summary_title",
@@ -543,7 +543,7 @@ export const projectdata = {
         },
         // {
         //     type: "video_large",
-        //     value: "../visual/escaperoom/escaperoomscenes.mp4"
+        //     value: "./assets/visual/escaperoom/escaperoomscenes.mp4"
         // },
         {
             type: "inline_summary_title",
@@ -563,7 +563,7 @@ export const projectdata = {
         },
         {
             type: "video_large",
-            value: "../visual/escaperoom/tunnel.mp4"
+            value: "./assets/visual/escaperoom/tunnel.mp4"
         },
         {
             type: "inline_summary_title",
@@ -593,7 +593,7 @@ export const projectdata = {
         },
         {
             type: "img",
-            value: "../visual/vrck/vrck.jpg"
+            value: "./assets/visual/vrck/vrck.jpg"
         },
         {
             type: "project_summary_copy",
@@ -625,7 +625,7 @@ export const projectdata = {
         }, 
         {
             type: "img",
-            value: "../visual/vrck/handticipations.png"
+            value: "./assets/visual/vrck/handticipations.png"
         },
         {
             type: "inline_summary_title",
