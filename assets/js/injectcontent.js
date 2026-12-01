@@ -1,4 +1,4 @@
-import {projectdata} from 'projectdata.js';
+import {projectdata} from './projectdata.js';
 var templates = document.createElement( 'template' );
 templates.innerHTML = await ( await fetch( '../templates.html' )).text();
 
